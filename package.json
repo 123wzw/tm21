@@ -1,0 +1,22 @@
+{
+  "name": "score-editor",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Collaborative music score editor with offline support",
+  "workspaces": [
+    "desktop",
+    "server",
+    "shared"
+  ],
+  "scripts": {
+    "dev:desktop": "cd desktop && npm run tauri dev",
+    "dev:server": "cd server && npm run dev",
+    "build:desktop": "cd desktop && npm run tauri build",
+    "build:server": "cd server && npm run build",
+    "dev": "concurrently \"npm:dev:desktop\" \"npm:dev:server\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "typescript": "^5.4.5"
+  }
+}
